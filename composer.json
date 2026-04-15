@@ -1,0 +1,26 @@
+{
+  "name": "secgin/payten-api-library",
+  "description": "PHP İçin Payten API Kütüphanesi",
+  "autoload": {
+    "psr-4": {
+      "YG\\Payten\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "App\\": "demo/src/"
+    }
+  },
+  "authors": [
+    {
+      "name": "Seçgin",
+      "email": "secginsanli@gmail.com"
+    }
+  ],
+  "require": {
+    "ext-curl": "*",
+    "ext-json": "*",
+    "ext-ctype": "*",
+    "ext-openssl": "*"
+  }
+}
