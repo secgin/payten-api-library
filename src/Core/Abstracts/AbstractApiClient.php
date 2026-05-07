@@ -7,9 +7,7 @@ use YG\Payten\Core\Abstracts\Config\Config;
 use YG\Payten\Core\Abstracts\Http\HttpClient;
 use YG\Payten\Core\Abstracts\Request\AbstractRequestHandler;
 use YG\Payten\Core\Abstracts\Result\Result;
-use YG\Payten\Core\Abstracts\Services\AccessTokenStorage;
 use YG\Payten\Core\Http\CurlHttpClient;
-use YG\Payten\Core\Services\SessionAccessTokenStorage;
 
 /**
  * @property-read HttpClient $httpClient

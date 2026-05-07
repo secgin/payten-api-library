@@ -20,7 +20,7 @@ class VerifyThreeDPayHandler extends AbstractRequestHandler
         $result = HashHelper::verifyHash($postData, $storeKey, $incomingHash);
 
         return $result
-            ? Result::success([])
+            ? Result::success([$postData])
             : Result::fail('400', 'Doğrulama başarısız');
     }
 }

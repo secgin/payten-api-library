@@ -14,8 +14,8 @@ use YG\Payten\Core\WrapperModel;
 class Result extends AbstractResult
 {
     private bool $success;
-    private string $errorCode;
-    private string $errorMessage;
+    private string $errorCode = '';
+    private string $errorMessage = '';
 
     public static function create(HttpResult $httpResult): Result
     {
